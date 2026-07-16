@@ -3,11 +3,19 @@
 
   window.Components.profile = {
     render(container, section, config) {
+      const photos = Array.isArray(section.photos) && section.photos.length
+        ? section.photos
+        : [config.photo].filter(Boolean);
+
       const div = document.createElement("div");
       div.className = "section section-profile";
       div.innerHTML = `
         <div class="profile-wrapper">
-          <img src="${config.photo}" alt="profile" class="profile-picture" />
+          <div class="profile-photo-grid">
+            ${photos.slice(0, 3).map((src, index) => `
+              <img src="${src}" alt="photo-${index + 1}" class="profile-picture" />
+            `).join("")}
+          </div>
         </div>
         <div class="wish">
           <h3 class="wish-hbd">${section.wishTitle || "Happy Birthday!"}</h3>
@@ -26,9 +34,9 @@
     },
 
     animate(tl, el) {
-      // Photo appears with gentle scale
-      tl.from(el.querySelector(".profile-picture"), {
-        duration: 0.8, scale: 0.5, opacity: 0, ease: "back.out(1.4)",
+      // Photos appear with a smooth stagger
+      tl.from(el.querySelectorAll(".profile-picture"), {
+        duration: 0.7, scale: 0.95, opacity: 0, y: 18, ease: "power2.out", stagger: 0.12,
       }, "-=2")
       // Wish title letters stagger in
       .from(el.querySelectorAll(".wish-hbd span"), {

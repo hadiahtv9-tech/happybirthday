@@ -322,16 +322,26 @@ body {
 
 .profile-wrapper {
   position: relative;
-  display: inline-block;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.profile-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  width: min(100%, 560px);
 }
 
 .profile-picture {
-  width: clamp(150px, 35vw, 280px);
-  height: clamp(150px, 35vw, 280px);
+  width: 100%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  border-radius: 50%;
+  border-radius: 18px;
   display: block;
-  border: 3px solid rgba(128, 128, 128, 0.15);
+  border: 2px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
 }
 
 .wish {

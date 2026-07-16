@@ -27,8 +27,8 @@
 
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
-  name: "Irene",
-  photo: "./img/irene.jpg",       // Place your photo in the img/ folder
+  name: "Rijal",
+  photo: "./img/rijal.jpeg",       // Place your photo in the img/ folder
   music: "./music/hbd.mpeg",      // Place your music in the music/ folder
 
   // ── Theme Colors ──────────────────────────────────────────────
@@ -55,8 +55,8 @@ const CONFIG = {
   sections: [
     {
       type: "greeting",
-      title: "Hi",
-      subtitle: "I really like your name btw!",
+      title: "Yo",
+      subtitle: "Selamat ulang tahun, bro! Semoga tahun ini makin solid, makin semangat, dan makin banyak hal keren yang bisa diraih.",
     },
     {
       type: "countdown",
@@ -65,29 +65,29 @@ const CONFIG = {
     },
     {
       type: "announcement",
-      text: "It's your birthday!! :D",
+      text: "Hari ini kamu resmi jadi orang yang lebih tua, tapi tetap keren dan nggak kalah semangat!",
     },
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
-      buttonText: "Send",
+        "Happy birthday, bro! Semoga kamu tetap sehat, fokus, dan penuh semangat buat ngeraih semua target. Jangan lupa enjoy the process dan tetap jadi versi terbaik dari diri sendiri.",
+      buttonText: "Kirim",
     },
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
-        "Because,",
-        "You are Special <span>:)</span>",
+        "Aku cuma mau bilang,",
+        "tahun ini jangan terlalu keras sama diri sendiri.",
+        "Jalan pelan-pelan saja,",
+        "tapi tetap konsisten.",
+        "Karena kamu pasti bisa <span>:) </span>",
       ],
-      bigLetters: "SO",
+      bigLetters: "GO",
     },
     {
       type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
+      text: "Success is the sum of small efforts, repeated day in and day out.",
+      author: "Robert Collier",
     },
     {
       type: "stars",
@@ -99,8 +99,13 @@ const CONFIG = {
     },
     {
       type: "profile",
-      wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishTitle: "Happy Birthday, Bro!",
+      wishText: "Semoga di usia baru ini kamu makin tenang, makin percaya diri, dan makin siap buat nyerang semua tantangan dengan kepala dingin.",
+      photos: [
+        "./img/rijal1.jpeg",
+        "./img/rijal2.jpeg",
+        "./img/rijal3.jpeg",
+      ],
     },
     {
       type: "fireworks",
@@ -112,8 +117,8 @@ const CONFIG = {
     },
     {
       type: "closing",
-      text: "Okay, now come back and tell me if you liked it.",
-      replayText: "Or click, if you want to watch it again.",
+      text: "Kalau kamu suka, nanti kita bisa bikin yang lebih seru lagi buat momen lain.",
+      replayText: "Kalau mau lihat lagi, klik tombol di bawah ya.",
     },
   ],
 };
